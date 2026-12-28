@@ -32,16 +32,16 @@ pipeline {
                 }
             }
         }
-        post{
-            always{
-                echo 'i will doing ci now'
-            }
-            success{
-                echo 'ci build completed successfully'
-            }
-            failure{
-                echo 'ci build failed'
-            }
+    }
+    post{
+        always{
+            echo 'i will doing ci now'
+        }
+        success{
+            echo 'ci build completed successfully'
+        }
+        failure{
+            echo 'ci build failed'
         }
     }
 }
