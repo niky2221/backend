@@ -32,6 +32,8 @@ pipeline {
                         aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin ${Accnt_ID}.dkr.ecr.us-east-1.amazonaws.com
 
                         docker build -t ${Accnt_ID}.dkr.ecr.us-east-1.amazonaws.com/expense/backend:${appVersion} .
+
+                        docker push ${Accnt_ID}.dkr.ecr.us-east-1.amazonaws.com/expense/backend:${appVersion}
                     """
                  }
                 }
